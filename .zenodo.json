@@ -1,0 +1,41 @@
+{
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Batista, Ana Carolina Bontempi",
+      "affiliation": "Graduate Program in Dentistry, Universidade Paulista (UNIP), São Paulo, Brazil"
+    },
+    {
+      "name": "Galiza, Thiago Costa de Oliveira",
+      "affiliation": "Graduate Program in Dentistry, Universidade Paulista (UNIP), São Paulo, Brazil"
+    },
+    {
+      "name": "Ferrarezi, Gabriele Lucas",
+      "affiliation": "Graduate Program in Dentistry, Universidade Paulista (UNIP), São Paulo, Brazil"
+    },
+    {
+      "name": "Malateaux, Gabriela",
+      "affiliation": "Graduate Program in Dentistry, Universidade Paulista (UNIP), São Paulo, Brazil"
+    },
+    {
+      "name": "Mesquita, Alfredo Mikail Melo",
+      "affiliation": "Graduate Program in Dentistry, Universidade Paulista (UNIP), São Paulo, Brazil"
+    },
+    {
+      "name": "Soares, Fernanda Cunha",
+      "affiliation": "Graduate Program in Dentistry, Universidade Paulista (UNIP), São Paulo, Brazil"
+    }
+  ],
+  "keywords": [
+    "SB Brasil",
+    "oral health surveys",
+    "dental caries",
+    "adolescents",
+    "Brazil",
+    "Stata"
+  ],
+  "title": "Analysis code for: Two decades of intersectional inequalities in untreated caries among Brazilian adolescents",
+  "description": "Stata code for the descriptive estimates, multilevel models, Jeopardy Index, slope and relative indices of inequality, additive interaction (RERI), sensitivity analyses and Figure 1 of the article 'Two decades of intersectional inequalities in untreated caries among Brazilian adolescents'. Requires the harmonized SB Brasil 2003–2010–2023 database produced with the code in github.com/GPESB/sbbrasil-harmonization."
+}
